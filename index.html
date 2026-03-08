@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Character Counter</title>
+</head>
+<style>
+    body{
+        font-family: Arial;
+        text-align: center;
+        margin-top: 50px;
+    }
+
+    textarea{
+        width: 400px;
+        height: 120px;
+        padding: 10px;
+        font-size: 16px;
+    }
+
+    #count{
+        margin-top: 10px;
+        font-weight: bold;
+    }
+
+    .warning{
+        color: red;
+    }
+</style>
+
+<body>
+    <h2>Message Box</h2>
+
+    <textarea id="massage" maxlength="200" placeholder="Type your massage..."></textarea>
+
+    <p id="count">0 / 200 Characters</p>
+    <p id="warning" class="warning"></p>
+    
+
+
+<script>
+
+    let textarea = document.getElementById("message");
+    let count = document.getElementById("count");
+    let warning = document.getElementById("warning");
+
+    textarea.addEventListener("input", function(){
+        let lengh = textarea.value.lengh;
+        let max = 200;
+
+
+count.innerText =  length + " / " + max + " characters";
+
+if(length == max){
+    Warning.innerText = "Characters limit reached";
+
+}
+else{
+    
+    Warning.innerText = "";
+}
+    });
+</script>
+</body>
+</html>
